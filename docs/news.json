@@ -6,8 +6,8 @@
   "slot": "am",
   "count": 7,
   "link": "https://www.yomiuri.co.jp/",
-  "file": "audio/news_20261217024609_paper0.mp3",
-  "date": "2026-12-17"
+  "file": "audio/news_20261218095812_paper0.mp3",
+  "date": "2026-12-18"
  },
  {
   "title": "朝のニュースまとめ",
@@ -16,8 +16,8 @@
   "slot": "am",
   "count": 7,
   "link": "https://www.asahi.com/",
-  "file": "audio/news_20261217024609_paper1.mp3",
-  "date": "2026-12-17"
+  "file": "audio/news_20261218095812_paper1.mp3",
+  "date": "2026-12-18"
  },
  {
   "title": "朝のニュースまとめ",
@@ -26,8 +26,8 @@
   "slot": "am",
   "count": 7,
   "link": "https://mainichi.jp/",
-  "file": "audio/news_20261217024609_paper2.mp3",
-  "date": "2026-12-17"
+  "file": "audio/news_20261218095812_paper2.mp3",
+  "date": "2026-12-18"
  },
  {
   "title": "朝のニュースまとめ",
@@ -36,18 +36,18 @@
   "slot": "am",
   "count": 7,
   "link": "https://www.sankei.com/",
-  "file": "audio/news_20261217024609_paper3.mp3",
-  "date": "2026-12-17"
+  "file": "audio/news_20261218095812_paper3.mp3",
+  "date": "2026-12-18"
  },
  {
   "title": "朝のニュースまとめ",
   "site": "北日本新聞",
   "group": "local",
   "slot": "am",
-  "count": 5,
+  "count": 7,
   "link": "https://news.yahoo.co.jp/media/kitanihon",
-  "file": "audio/news_20261217024609_local0.mp3",
-  "date": "2026-12-17"
+  "file": "audio/news_20261218095812_local0.mp3",
+  "date": "2026-12-18"
  },
  {
   "title": "朝のニュースまとめ",
@@ -56,8 +56,8 @@
   "slot": "am",
   "count": 7,
   "link": "https://news.yahoo.co.jp/media/hokkoku",
-  "file": "audio/news_20261217024609_local1.mp3",
-  "date": "2026-12-17"
+  "file": "audio/news_20261218095812_local1.mp3",
+  "date": "2026-12-18"
  },
  {
   "title": "朝のニュースまとめ",
@@ -74,20 +74,20 @@
   "site": "東洋経済",
   "group": "biz",
   "slot": "am",
-  "count": 6,
+  "count": 7,
   "link": "https://toyokeizai.net/",
-  "file": "audio/news_20261217024609_biz0.mp3",
-  "date": "2026-12-17"
+  "file": "audio/news_20261218095812_biz0.mp3",
+  "date": "2026-12-18"
  },
  {
   "title": "朝のニュースまとめ",
   "site": "PRESIDENT Online",
   "group": "biz",
   "slot": "am",
-  "count": 5,
+  "count": 7,
   "link": "https://president.jp/",
-  "file": "audio/news_20261217024609_biz1.mp3",
-  "date": "2026-12-17"
+  "file": "audio/news_20261218095812_biz1.mp3",
+  "date": "2026-12-18"
  },
  {
   "title": "朝のニュースまとめ",
@@ -96,7 +96,7 @@
   "slot": "am",
   "count": 7,
   "link": "https://www.jiji.com/",
-  "file": "audio/news_20261217024609_biz2.mp3",
-  "date": "2026-12-17"
+  "file": "audio/news_20261218095812_biz2.mp3",
+  "date": "2026-12-18"
  }
 ]
