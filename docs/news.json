@@ -11,82 +11,12 @@
  },
  {
   "title": "夕方のニュースまとめ",
-  "site": "朝日新聞",
-  "group": "paper",
-  "slot": "pm",
-  "count": 7,
-  "link": "https://www.asahi.com/",
-  "file": "audio/news_20261220220140_paper1.mp3",
-  "date": "2026-12-20"
- },
- {
-  "title": "夕方のニュースまとめ",
-  "site": "毎日新聞",
-  "group": "paper",
-  "slot": "pm",
-  "count": 7,
-  "link": "https://mainichi.jp/",
-  "file": "audio/news_20261220220140_paper2.mp3",
-  "date": "2026-12-20"
- },
- {
-  "title": "夕方のニュースまとめ",
-  "site": "産経新聞",
-  "group": "paper",
-  "slot": "pm",
-  "count": 7,
-  "link": "https://www.sankei.com/",
-  "file": "audio/news_20261220220140_paper3.mp3",
-  "date": "2026-12-20"
- },
- {
-  "title": "夕方のニュースまとめ",
-  "site": "北國新聞",
-  "group": "local",
-  "slot": "pm",
-  "count": 7,
-  "link": "https://news.yahoo.co.jp/media/hokkoku",
-  "file": "audio/news_20261220220140_local1.mp3",
-  "date": "2026-12-20"
- },
- {
-  "title": "夕方のニュースまとめ",
   "site": "新潟日報",
   "group": "local",
   "slot": "pm",
   "count": 4,
   "link": "https://news.yahoo.co.jp/media/niigatan",
   "file": "audio/news_20261220220140_local2.mp3",
-  "date": "2026-12-20"
- },
- {
-  "title": "夕方のニュースまとめ",
-  "site": "東洋経済",
-  "group": "biz",
-  "slot": "pm",
-  "count": 7,
-  "link": "https://toyokeizai.net/",
-  "file": "audio/news_20261220220140_biz0.mp3",
-  "date": "2026-12-20"
- },
- {
-  "title": "夕方のニュースまとめ",
-  "site": "PRESIDENT Online",
-  "group": "biz",
-  "slot": "pm",
-  "count": 7,
-  "link": "https://president.jp/",
-  "file": "audio/news_20261220220140_biz1.mp3",
-  "date": "2026-12-20"
- },
- {
-  "title": "夕方のニュースまとめ",
-  "site": "時事通信",
-  "group": "biz",
-  "slot": "pm",
-  "count": 7,
-  "link": "https://www.jiji.com/",
-  "file": "audio/news_20261220220140_biz2.mp3",
   "date": "2026-12-20"
  },
  {
@@ -106,8 +36,8 @@
   "slot": "am",
   "count": 7,
   "link": "https://www.asahi.com/",
-  "file": "audio/news_20261220085907_paper1.mp3",
-  "date": "2026-12-20"
+  "file": "audio/news_20261221094110_paper1.mp3",
+  "date": "2026-12-21"
  },
  {
   "title": "朝のニュースまとめ",
@@ -116,8 +46,8 @@
   "slot": "am",
   "count": 7,
   "link": "https://mainichi.jp/",
-  "file": "audio/news_20261220085907_paper2.mp3",
-  "date": "2026-12-20"
+  "file": "audio/news_20261221094110_paper2.mp3",
+  "date": "2026-12-21"
  },
  {
   "title": "朝のニュースまとめ",
@@ -126,18 +56,18 @@
   "slot": "am",
   "count": 7,
   "link": "https://www.sankei.com/",
-  "file": "audio/news_20261220085907_paper3.mp3",
-  "date": "2026-12-20"
+  "file": "audio/news_20261221094110_paper3.mp3",
+  "date": "2026-12-21"
  },
  {
   "title": "朝のニュースまとめ",
   "site": "北日本新聞",
   "group": "local",
   "slot": "am",
-  "count": 4,
+  "count": 5,
   "link": "https://news.yahoo.co.jp/media/kitanihon",
-  "file": "audio/news_20261220085907_local0.mp3",
-  "date": "2026-12-20"
+  "file": "audio/news_20261221094110_local0.mp3",
+  "date": "2026-12-21"
  },
  {
   "title": "朝のニュースまとめ",
@@ -146,8 +76,8 @@
   "slot": "am",
   "count": 7,
   "link": "https://news.yahoo.co.jp/media/hokkoku",
-  "file": "audio/news_20261220085907_local1.mp3",
-  "date": "2026-12-20"
+  "file": "audio/news_20261221094110_local1.mp3",
+  "date": "2026-12-21"
  },
  {
   "title": "朝のニュースまとめ",
@@ -166,8 +96,8 @@
   "slot": "am",
   "count": 7,
   "link": "https://toyokeizai.net/",
-  "file": "audio/news_20261220085907_biz0.mp3",
-  "date": "2026-12-20"
+  "file": "audio/news_20261221094110_biz0.mp3",
+  "date": "2026-12-21"
  },
  {
   "title": "朝のニュースまとめ",
@@ -176,8 +106,8 @@
   "slot": "am",
   "count": 7,
   "link": "https://president.jp/",
-  "file": "audio/news_20261220085907_biz1.mp3",
-  "date": "2026-12-20"
+  "file": "audio/news_20261221094110_biz1.mp3",
+  "date": "2026-12-21"
  },
  {
   "title": "朝のニュースまとめ",
@@ -186,7 +116,7 @@
   "slot": "am",
   "count": 7,
   "link": "https://www.jiji.com/",
-  "file": "audio/news_20261220085907_biz2.mp3",
-  "date": "2026-12-20"
+  "file": "audio/news_20261221094110_biz2.mp3",
+  "date": "2026-12-21"
  }
 ]
