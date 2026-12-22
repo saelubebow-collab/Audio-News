@@ -44,10 +44,10 @@
   "site": "北日本新聞",
   "group": "local",
   "slot": "am",
-  "count": 5,
+  "count": 7,
   "link": "https://news.yahoo.co.jp/media/kitanihon",
-  "file": "audio/news_20261221094110_local0.mp3",
-  "date": "2026-12-21"
+  "file": "audio/news_20261222115107_local0.mp3",
+  "date": "2026-12-22"
  },
  {
   "title": "朝のニュースまとめ",
