@@ -19,7 +19,7 @@ SITES = [
     ("ソトコト", "https://sotokoto-online.jp/", ""),
     ("greenz", "https://greenz.jp/", ""),
     ("LOCAL LETTER", "https://localletter.jp/", ""),
-    ("TOMORUBA", "https://tomoruba.eiicon.net/", ""),
+    ("TOMORUBA", "https://tomoruba.eiicon.net/", r"/articles/\d+"),
     ("BRIDGE", "https://thebridge.jp/", ""),
     ("The H Magazine", "https://www.hakuhodo.co.jp/magazine/", r"/magazine/\d+/?$"),
     ("生活者DDM通信", "https://seikatsusha-ddm.com/", r"/article/\d+/?$"),
@@ -184,7 +184,13 @@ def from_feed(url):
             cands.append(urljoin(url, l["href"]))
     except Exception as ex:
         print("サイトを開けません:", url, ex)
-    cands += [urljoin(url, "feed/"), urljoin(url, "rss"), urljoin(url, "feed")]
+    try:
+        for a in s.find_all("a", href=True):
+            if a.get_text(strip=True).upper() in ("RSS", "ATOM") or re.search(r"(rss|atom)[^/]*\.xml$", a["href"]):
+                cands.append(urljoin(url, a["href"]))
+    except Exception:
+        pass
+    cands += [urljoin(url, p) for p in ("feed/", "rss", "feed", "atom.xml", "rss.xml", "index.xml", "feed.xml")]
     for c in cands:
         try:
             f = feedparser.parse(requests.get(c, headers=UA, timeout=30).content)
