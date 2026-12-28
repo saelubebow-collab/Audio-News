@@ -25,8 +25,9 @@ SITES = [
     ("生活者DDM通信", "https://seikatsusha-ddm.com/", r"/article/\d+/?$"),
     ("BUSINESS INSIDER", "https://www.businessinsider.jp/", ""),
 ]
-MAX_PER_SITE = 1   # 1サイトあたり1回に作る最大本数
-MAX_TOTAL = 4      # 全体で1回に作る最大本数
+MAX_PER_SITE = 1   # 1サイトあたり1回に作る最大本数（その朝の最新記事）
+MAX_TOTAL = 10     # 全体で1回に作る最大本数
+KEEP_DAYS = 7      # ページに残す日数（これより古い解説は自動で消す）
 TEXT_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"]
 VOICE = "ja-JP-NanamiNeural"
 UA = {"User-Agent": "Mozilla/5.0"}
@@ -39,6 +40,7 @@ READING = {
 JST = datetime.timezone(datetime.timedelta(hours=9))
 NOW = datetime.datetime.now(JST)
 TODAY = NOW.date()
+CUTOFF = TODAY - datetime.timedelta(days=KEEP_DAYS - 1)
 
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
 root = pathlib.Path("docs")
@@ -86,6 +88,15 @@ if listened.exists():
     for p in listened.iterdir():
         if p.is_file():
             p.unlink()
+
+# 直近1週間より古い解説は、音声ファイルごと消す
+old = [x for x in eps if x.get("date", "") < CUTOFF.isoformat()]
+for x in old:
+    f = root / x["file"]
+    if f.exists():
+        f.unlink()
+    print("1週間を過ぎたので削除:", x["title"])
+eps = [x for x in eps if x not in old]
 
 
 def save():
@@ -171,7 +182,7 @@ def from_page(url, pattern):
         h = urljoin(url, a["href"]).split("#")[0]
         if re.search(pattern, h) and h not in got:
             got.add(h)
-            items.append(SimpleNamespace(link=h, title=a.get_text(" ", strip=True), text=""))
+            items.append(SimpleNamespace(link=h, title=a.get_text(" ", strip=True), text="", when=None))
     print(f"記事リンク {len(items)}件:", url)
     return items
 
@@ -202,7 +213,9 @@ def from_feed(url):
                         continue
                     body = e.get("content", [{}])[0].get("value", "") or e.get("summary", "")
                     text = BeautifulSoup(body, "html.parser").get_text("\n", strip=True)
-                    out.append(SimpleNamespace(link=e.link, title=e.get("title", ""), text=text))
+                    d = e.get("published_parsed") or e.get("updated_parsed")
+                    when = datetime.date(d.tm_year, d.tm_mon, d.tm_mday) if d else None
+                    out.append(SimpleNamespace(link=e.link, title=e.get("title", ""), text=text, when=when))
                 return out
         except Exception:
             pass
@@ -239,6 +252,9 @@ for name, url, pattern in SITES:
             seen.add(e.link)
         seen.add(key)
         print("初めてのサイトなので最新1本だけ:", name)
+    for e in items:
+        if e.when and e.when < CUTOFF:
+            seen.add(e.link)   # 1週間より前の記事は作らない
     new = [e for e in items if e.link not in seen][:MAX_PER_SITE]
     print(f"{name}：新着 {len(new)}本")
     per_site.append([(name, e) for e in new])
