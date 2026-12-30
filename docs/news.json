@@ -1,15 +1,5 @@
 [
  {
-  "title": "夕方のニュースまとめ",
-  "site": "PRESIDENT Online",
-  "group": "biz",
-  "slot": "pm",
-  "count": 7,
-  "link": "https://president.jp/",
-  "file": "audio/news_20261229125748_biz1.mp3",
-  "date": "2026-12-29"
- },
- {
   "title": "朝のニュースまとめ",
   "site": "読売新聞",
   "group": "paper",
@@ -96,8 +86,8 @@
   "slot": "am",
   "count": 7,
   "link": "https://president.jp/",
-  "file": "audio/news_20261229022835_biz1.mp3",
-  "date": "2026-12-29"
+  "file": "audio/news_20261230111008_biz1.mp3",
+  "date": "2026-12-30"
  },
  {
   "title": "朝のニュースまとめ",
